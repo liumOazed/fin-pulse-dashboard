@@ -35,4 +35,4 @@ date,composite,label,regime,spy_close,trend,momentum,volatility,breadth,diversif
 2026-12-03,43.9,Risk-Off,Uptrend · stressed,739.18,75.0,7.8,19.4,77.3,30.2,53.9,neutral,0.581,bear,0.464,bear,0.605,bear,0.924,neutral,0.693,bear,0.365,bull,0.696,bull,0.599,neutral,0.272,neutral,0.594
 2026-12-04,33.7,Risk-Off,Transition,728.08,25.0,6.3,13.5,77.3,33.7,46.1,bear,0.526,bear,0.526,bear,0.606,bear,0.929,neutral,0.69,bear,0.366,bull,0.698,bull,0.6,neutral,0.272,neutral,0.678
 2026-12-07,32.7,Risk-Off,Transition,721.14,25.0,5.8,13.5,72.7,35.7,43.3,bear,0.559,bear,0.559,bear,0.604,bear,0.923,neutral,0.692,bear,0.361,bull,0.697,bull,0.602,neutral,0.295,neutral,0.693
-2026-12-08,33.7,Risk-Off,Transition,724.36,25.0,7.1,15.5,72.7,35.7,46.3,neutral,0.512,bear,0.523,bear,0.605,bear,0.926,neutral,0.691,bear,0.361,bull,0.697,bull,0.606,neutral,0.269,neutral,0.685
+2026-12-08,33.7,Risk-Off,Transition,724.36,25.0,7.1,15.5,72.7,35.3,46.3,neutral,0.512,bear,0.523,bear,0.602,bear,0.915,neutral,0.687,bear,0.348,bull,0.697,bull,0.606,bull,0.588,neutral,0.695
