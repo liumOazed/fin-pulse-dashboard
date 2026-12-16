@@ -41,3 +41,4 @@ date,composite,label,regime,spy_close,trend,momentum,volatility,breadth,diversif
 2026-12-11,27.9,Risk-Off,Transition,705.29,25.0,3.7,14.3,36.4,45.6,42.5,bear,0.556,bear,0.568,bear,0.421,bear,0.931,neutral,0.37,neutral,0.453,bull,0.696,bull,0.601,bull,0.596,bear,0.599
 2026-12-14,22.3,Risk-Off,Transition,697.43,25.0,3.0,11.1,27.3,27.8,39.4,bear,0.6,bear,0.611,bull,0.628,bear,0.6,neutral,0.364,neutral,0.435,bull,0.695,bull,0.651,bull,0.606,bear,0.6
 2026-12-15,21.5,Risk-Off,Transition,695.12,25.0,3.2,9.1,22.7,31.0,37.8,bear,0.569,bear,0.616,bull,0.633,bear,0.601,neutral,0.361,neutral,0.44,bull,0.367,bull,0.611,bull,0.733,bear,0.6
+2026-12-16,23.1,Risk-Off,Transition,697.31,25.0,2.0,14.7,22.7,32.9,41.0,bear,0.578,bear,0.587,bull,0.639,bear,0.6,neutral,0.361,neutral,0.441,bull,0.691,bull,0.757,bull,0.728,bear,0.6
